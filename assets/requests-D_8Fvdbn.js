@@ -1,0 +1,1 @@
+import{lt as e}from"./index-CIVX5tqY.js";var t=e(`requests`,[]);t.get().some(e=>e.kind!==`banquet`)&&t.set(e=>e.filter(e=>e.kind===`banquet`));var n=t.use;function r(e){let n={...e,id:`B-${200+t.get().length*3}`};return t.set(e=>[n,...e]),n}export{n,r as t};

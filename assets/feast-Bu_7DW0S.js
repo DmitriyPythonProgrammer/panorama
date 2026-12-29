@@ -1,0 +1,1 @@
+import{lt as e}from"./index-CIVX5tqY.js";var t=e(`feast`,null),n=t.use,r=e=>t.set(e),i=()=>t.set(null);export{r as n,n as r,i as t};
